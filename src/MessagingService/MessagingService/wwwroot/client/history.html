@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h3>History (last 10 minutes)</h3>
+<pre id="out">Loading...</pre>
+
+<script>
+async function load() {
+  const out = document.getElementById('out');
+  try {
+    // создаём даты в UTC
+    const now = new Date();
+    const to = new Date(now.toISOString()); // UTC
+    const from = new Date(to.getTime() - 10 * 60 * 1000);
+
+    const url = `/api/messages?from=${from.toISOString()}&to=${to.toISOString()}`;
+    console.log("Fetching:", url);
+
+    const res = await fetch(url);
+    if (!res.ok) throw new Error("HTTP " + res.status);
+
+    const data = await res.json();
+    console.log("Response:", data);
+
+    if (!data.length) {
+      out.textContent = "No messages found for the last 10 minutes.";
+      return;
+    }
+
+    out.textContent = data.map(m => {
+      const createdAt = m.createdAt || m.CreatedAt;
+      const clientSeq = m.clientSeq || m.ClientSeq;
+      const text = m.text || m.Text;
+      // вывод в локальном времени, чтобы человек понимал
+      const time = new Date(createdAt).toLocaleTimeString();
+      return `[${time}] #${clientSeq}: ${text}`;
+    }).join('\n');
+
+  } catch (err) {
+    console.error(err);
+    out.textContent = "Error loading history: " + err.message;
+  }
+}
+
+load();
+</script>
+</body>
+</html>

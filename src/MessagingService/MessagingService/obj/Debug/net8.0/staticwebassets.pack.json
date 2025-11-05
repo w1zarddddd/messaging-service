@@ -1,0 +1,33 @@
+{
+  "Files": [
+    {
+      "Id": "/home/w1/messaging-service/src/MessagingService/MessagingService/wwwroot/client/history.html",
+      "PackagePath": "staticwebassets/client/history.html"
+    },
+    {
+      "Id": "/home/w1/messaging-service/src/MessagingService/MessagingService/wwwroot/client/realtime.html",
+      "PackagePath": "staticwebassets/client/realtime.html"
+    },
+    {
+      "Id": "/home/w1/messaging-service/src/MessagingService/MessagingService/wwwroot/client/send.html",
+      "PackagePath": "staticwebassets/client/send.html"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.MessagingService.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.build.MessagingService.props",
+      "PackagePath": "build\\MessagingService.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.MessagingService.props",
+      "PackagePath": "buildMultiTargeting\\MessagingService.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.MessagingService.props",
+      "PackagePath": "buildTransitive\\MessagingService.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

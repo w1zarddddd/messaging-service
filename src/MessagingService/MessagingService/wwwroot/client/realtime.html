@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Realtime Chat</title>
+  <style>
+    body { font-family: sans-serif; margin: 20px; }
+    #log { border: 1px solid #ccc; padding: 10px; height: 300px; overflow-y: auto; white-space: pre-wrap; }
+  </style>
+</head>
+<body>
+  <h2>Realtime Messages</h2>
+  <div id="log">Connecting...</div>
+
+ <script>
+  const log = document.getElementById("log");
+  const socket = new WebSocket("ws://localhost:8080/ws");
+
+  socket.onopen = () => {
+    log.innerHTML += " Connected to WebSocket<br>";
+  };
+
+  socket.onmessage = (event) => {
+    const data = JSON.parse(event.data);
+    console.log("RAW message:", data);
+
+    // Поддержка разных стилей имен (и PascalCase, и camelCase)
+    const createdAt = data.createdAt || data.CreatedAt;
+    const clientSeq = data.clientSeq || data.ClientSeq;
+    const text = data.text || data.Text;
+
+    const time = new Date(createdAt).toLocaleTimeString();
+    const line = `[${time}] #${clientSeq}: ${text}`;
+    log.innerHTML += line + "<br>";
+  };
+
+  socket.onclose = () => {
+    log.innerHTML += " Disconnected<br>";
+  };
+</script>
+
+
+</body>
+</html>

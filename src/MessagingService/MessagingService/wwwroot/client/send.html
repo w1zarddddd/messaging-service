@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h3>Send Message</h3>
+<input id="seq" placeholder="Seq" type="number" value="1">
+<input id="text" placeholder="Text" maxlength="128">
+<button onclick="send()">Send</button>
+
+<script>
+async function send() {
+  const seq = document.getElementById("seq").value;
+  const text = document.getElementById("text").value;
+  await fetch('/api/messages', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({clientSeq: Number(seq), text})
+  });
+}
+</script>
+</body>
+</html>

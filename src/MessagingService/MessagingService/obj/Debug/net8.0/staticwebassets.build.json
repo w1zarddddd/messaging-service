@@ -1,0 +1,77 @@
+{
+  "Version": 1,
+  "Hash": "TqpvnhsW63l+dvjHdZp2/tqBR5K0K/qjQ0bnhVMWuzs=",
+  "Source": "MessagingService",
+  "BasePath": "_content/MessagingService",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "MessagingService/wwwroot",
+      "Source": "MessagingService",
+      "ContentRoot": "/home/w1/messaging-service/src/MessagingService/MessagingService/wwwroot/",
+      "BasePath": "_content/MessagingService",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "/home/w1/messaging-service/src/MessagingService/MessagingService/wwwroot/client/history.html",
+      "SourceId": "MessagingService",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/w1/messaging-service/src/MessagingService/MessagingService/wwwroot/",
+      "BasePath": "_content/MessagingService",
+      "RelativePath": "client/history.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/client/history.html"
+    },
+    {
+      "Identity": "/home/w1/messaging-service/src/MessagingService/MessagingService/wwwroot/client/realtime.html",
+      "SourceId": "MessagingService",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/w1/messaging-service/src/MessagingService/MessagingService/wwwroot/",
+      "BasePath": "_content/MessagingService",
+      "RelativePath": "client/realtime.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/client/realtime.html"
+    },
+    {
+      "Identity": "/home/w1/messaging-service/src/MessagingService/MessagingService/wwwroot/client/send.html",
+      "SourceId": "MessagingService",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/w1/messaging-service/src/MessagingService/MessagingService/wwwroot/",
+      "BasePath": "_content/MessagingService",
+      "RelativePath": "client/send.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/client/send.html"
+    }
+  ]
+}
